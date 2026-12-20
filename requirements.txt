@@ -1,0 +1,17 @@
+numpy==2.3.5
+pandas==2.3.3
+polars==1.44.2
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+catboost==1.2.10
+torch==2.10.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors>=0.5
+sentencepiece>=0.2
+anyascii==0.3.3
+PyStemmer==3.2.1
+rapidfuzz==4.0.1
+requests>=2.31
